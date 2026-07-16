@@ -68,24 +68,42 @@ The simulation includes Gaussian sensor noise and explicit control-voltage satur
 The control systems are designed and evaluated according to the following requirements:
 
 Tracking error below 10% at frequencies up to 1 rad/s,
+
 Phase margin greater than 20°,
+
 Stable operation across uncertain damping values,
+
 Motor voltage maintained within ±5 V,
+
 Accurate roll, pitch, and travel reference tracking,
+
 Robust behaviour under sensor noise,
+
 Safe and stable transient responses,
+
 **Technologies and Methods:**
 MATLAB,
+
 Control System Toolbox,
+
 Transfer-function modelling,
+
 State-space modelling,
+
 PI and Lead compensation,
+
 Cascaded PID control,
+
 Linear Quadratic Regulator,
+
 Linear Quadratic Estimator,
+
 Kalman filtering,
+
 Bode and stability-margin analysis,
+
 Actuator-saturation simulation,
+
 Sensor-noise simulation
 
 This project demonstrates a complete control-engineering workflow, from nonlinear modelling and linearisation to classical controller design, optimal state feedback, state estimation, simulation, and robustness verification.
